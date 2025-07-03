@@ -6,11 +6,20 @@
     <description>Recent content in P Hager on Martin J. Menten</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>&amp;copy; 2024</copyright>
-    <lastBuildDate>Tue, 01 Nov 2022 00:00:00 +0100</lastBuildDate>
+    <copyright>&amp;copy; 2025</copyright>
+    <lastBuildDate>Sun, 01 Jun 2025 00:00:00 +0200</lastBuildDate>
     
 	<atom:link href="/authors/p-hager/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>A Tale of Two Classes: Adapting Supervised Contrastive Learning to Binary Imbalanced Datasets</title>
+      <link>/publication/binarycontrastive/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0200</pubDate>
+      
+      <guid>/publication/binarycontrastive/</guid>
+      <description>&amp;nbsp;</description>
+    </item>
     
     <item>
       <title>Best of both worlds: Multimodal contrastive learning with tabular and imaging data</title>

@@ -6,11 +6,38 @@
     <description>Recent content in Publications on Martin J. Menten</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>&amp;copy; 2024</copyright>
-    <lastBuildDate>Sun, 01 Oct 2023 00:00:00 +0200</lastBuildDate>
+    <copyright>&amp;copy; 2025</copyright>
+    <lastBuildDate>Sun, 01 Jun 2025 00:00:00 +0200</lastBuildDate>
     
 	<atom:link href="/publication/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>A Tale of Two Classes: Adapting Supervised Contrastive Learning to Binary Imbalanced Datasets</title>
+      <link>/publication/binarycontrastive/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0200</pubDate>
+      
+      <guid>/publication/binarycontrastive/</guid>
+      <description>&amp;nbsp;</description>
+    </item>
+    
+    <item>
+      <title>Metadata-enhanced contrastive learning from retinal optical coherence tomography images</title>
+      <link>/publication/metadataenhanced/</link>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
+      
+      <guid>/publication/metadataenhanced/</guid>
+      <description>&amp;nbsp;</description>
+    </item>
+    
+    <item>
+      <title>Synthetic optical coherence tomography angiographs for detailed retinal vessel segmentation without human annotations</title>
+      <link>/publication/octaseg2/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0100</pubDate>
+      
+      <guid>/publication/octaseg2/</guid>
+      <description>&amp;nbsp;</description>
+    </item>
     
     <item>
       <title>A skeletonization algorithm for gradient-based optimization</title>
@@ -63,15 +90,6 @@
       <pubDate>Fri, 01 Dec 2017 00:00:00 +0100</pubDate>
       
       <guid>/publication/lungsbrtreview/</guid>
-      <description>&amp;nbsp;</description>
-    </item>
-    
-    <item>
-      <title>Tumour auto-contouring on 2d cine MRI for locally advanced lung cancer: A comparative study</title>
-      <link>/publication/4alg/</link>
-      <pubDate>Fri, 01 Dec 2017 00:00:00 +0100</pubDate>
-      
-      <guid>/publication/4alg/</guid>
       <description>&amp;nbsp;</description>
     </item>
     

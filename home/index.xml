@@ -6,7 +6,7 @@
     <description>Recent content in Homes on Martin J. Menten</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>&amp;copy; 2024</copyright>
+    <copyright>&amp;copy; 2025</copyright>
     
 	<atom:link href="/home/index.xml" rel="self" type="application/rss+xml" />
     
@@ -27,6 +27,17 @@
       
       <guid>/home/about/</guid>
       <description></description>
+    </item>
+    
+    <item>
+      <title>AI for Vision group</title>
+      <link>/home/group/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>/home/group/</guid>
+      <description>I lead the AI for Vision group that focuses on the development and application of machine learning algorithms for the fields of medical imaging and ophthalmology. We are particularly interested in weakly and self-supervised learning to address data scarcity in healthcare and the integration of multimodal clinical data with medical images.
+Currently, the group consists of six PhD students:
+ Alexander Weers Andrea Posada Cárdenas David Mildenberger (co-supervised with Professor Daniel Rueckert) Lucie Huang Linus Kreitner (co-supervised with Professor Daniel Rueckert) Wenke Karbole  </description>
     </item>
     
     <item>

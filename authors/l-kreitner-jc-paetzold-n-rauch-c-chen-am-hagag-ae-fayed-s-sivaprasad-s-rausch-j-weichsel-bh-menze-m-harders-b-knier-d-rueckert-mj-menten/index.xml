@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>L Kreitner, JC Paetzold, N Rauch, C Chen, AM Hagag, AE Fayed, S Sivaprasad, S Rausch, J Weichsel, BH Menze, M Harders, B Knier, D Rueckert, MJ Menten on Martin J. Menten</title>
+    <link>/authors/l-kreitner-jc-paetzold-n-rauch-c-chen-am-hagag-ae-fayed-s-sivaprasad-s-rausch-j-weichsel-bh-menze-m-harders-b-knier-d-rueckert-mj-menten/</link>
+    <description>Recent content in L Kreitner, JC Paetzold, N Rauch, C Chen, AM Hagag, AE Fayed, S Sivaprasad, S Rausch, J Weichsel, BH Menze, M Harders, B Knier, D Rueckert, MJ Menten on Martin J. Menten</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <copyright>&amp;copy; 2025</copyright>
+    <lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0100</lastBuildDate>
+    
+	<atom:link href="/authors/l-kreitner-jc-paetzold-n-rauch-c-chen-am-hagag-ae-fayed-s-sivaprasad-s-rausch-j-weichsel-bh-menze-m-harders-b-knier-d-rueckert-mj-menten/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Synthetic optical coherence tomography angiographs for detailed retinal vessel segmentation without human annotations</title>
+      <link>/publication/octaseg2/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0100</pubDate>
+      
+      <guid>/publication/octaseg2/</guid>
+      <description>&amp;nbsp;</description>
+    </item>
+    
+  </channel>
+</rss>

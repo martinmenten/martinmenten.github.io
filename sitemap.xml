@@ -4,6 +4,30 @@
     
     <url>
     
+      <loc>/publication/binarycontrastive/</loc>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/publication/metadataenhanced/</loc>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/publication/octaseg2/</loc>
+      <lastmod>2024-01-01T00:00:00+01:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
       <loc>/publication/skel/</loc>
       <lastmod>2023-10-01T00:00:00+02:00</lastmod>
     </url>
@@ -52,14 +76,6 @@
     
     <url>
     
-      <loc>/publication/4alg/</loc>
-      <lastmod>2017-12-01T00:00:00+01:00</lastmod>
-    </url>
-    
-  
-    
-    <url>
-    
       <loc>/publication/ereps1/</loc>
       <lastmod>2016-06-01T00:00:00+02:00</lastmod>
     </url>
@@ -75,17 +91,8 @@
     
     <url>
     
-      <loc>/authors/-jr-mcclelland/</loc>
-      <lastmod>2017-12-01T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    <url>
-    
       <loc>/publication_types/1/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -94,7 +101,7 @@
     <url>
     
       <loc>/publication_types/2/</loc>
-      <lastmod>2019-12-01T00:00:00+01:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -139,7 +146,7 @@
     <url>
     
       <loc>/authors/aj-lotery/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -165,16 +172,7 @@
     <url>
     
       <loc>/authors/</loc>
-      <lastmod>2017-12-01T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    <url>
-    
-      <loc>/authors/b-eiben/</loc>
-      <lastmod>2017-12-01T00:00:00+01:00</lastmod>
+      <lastmod>2022-09-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -226,8 +224,8 @@
     
     <url>
     
-      <loc>/authors/d-rueckert/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <loc>/authors/d-mildenberger/</loc>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -235,8 +233,8 @@
     
     <url>
     
-      <loc>/authors/dj-hawkes/</loc>
-      <lastmod>2017-12-01T00:00:00+01:00</lastmod>
+      <loc>/authors/d-rueckert/</loc>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -254,7 +252,7 @@
     <url>
     
       <loc>/authors/h-bogunovi%C4%87/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -263,7 +261,7 @@
     <url>
     
       <loc>/authors/hpn-scholl/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -316,6 +314,24 @@
     
     <url>
     
+      <loc>/authors/l-fritsche/</loc>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/authors/l-kreitner-jc-paetzold-n-rauch-c-chen-am-hagag-ae-fayed-s-sivaprasad-s-rausch-j-weichsel-bh-menze-m-harders-b-knier-d-rueckert-mj-menten/</loc>
+      <lastmod>2024-01-01T00:00:00+01:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
       <loc>/authors/m-moreau/</loc>
       <lastmod>2019-12-01T00:00:00+01:00</lastmod>
       <priority>0</priority>
@@ -344,7 +360,7 @@
     <url>
     
       <loc>/authors/mj-menten/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -353,7 +369,7 @@
     <url>
     
       <loc>/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -362,7 +378,7 @@
     <url>
     
       <loc>/authors/o-leingang/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -380,7 +396,7 @@
     <url>
     
       <loc>/authors/p-hager/</loc>
-      <lastmod>2022-11-01T00:00:00+01:00</lastmod>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -389,7 +405,7 @@
     <url>
     
       <loc>/publication_types/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -398,7 +414,7 @@
     <url>
     
       <loc>/publication/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
     </url>
     
   
@@ -406,7 +422,7 @@
     <url>
     
       <loc>/authors/r-holland/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -451,7 +467,7 @@
     <url>
     
       <loc>/authors/s-riedl/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -469,7 +485,16 @@
     <url>
     
       <loc>/authors/s-sivaprasad/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/authors/t-prevost/</loc>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -495,7 +520,7 @@
     <url>
     
       <loc>/authors/u-schmidt-erfurth/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
