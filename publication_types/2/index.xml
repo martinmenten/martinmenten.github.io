@@ -6,11 +6,20 @@
     <description>Recent content in 2 on Martin J. Menten</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>&amp;copy; 2025</copyright>
-    <lastBuildDate>Tue, 01 Oct 2024 00:00:00 +0200</lastBuildDate>
+    <copyright>&amp;copy; 2026</copyright>
+    <lastBuildDate>Fri, 01 Aug 2025 00:00:00 +0200</lastBuildDate>
     
 	<atom:link href="/publication_types/2/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Specialized curricula for training vision language models in retinal image analysis</title>
+      <link>/publication/retinavlm/</link>
+      <pubDate>Fri, 01 Aug 2025 00:00:00 +0200</pubDate>
+      
+      <guid>/publication/retinavlm/</guid>
+      <description>&amp;nbsp;</description>
+    </item>
     
     <item>
       <title>Metadata-enhanced contrastive learning from retinal optical coherence tomography images</title>
@@ -27,33 +36,6 @@
       <pubDate>Mon, 01 Jan 2024 00:00:00 +0100</pubDate>
       
       <guid>/publication/octaseg2/</guid>
-      <description>&amp;nbsp;</description>
-    </item>
-    
-    <item>
-      <title>Automatic reconstruction of the delivered dose of the day using MR-linac treatment log files and online MR imaging</title>
-      <link>/publication/odr/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/publication/odr/</guid>
-      <description>&amp;nbsp;</description>
-    </item>
-    
-    <item>
-      <title>MRI-guided lung SBRT: Present and future developments</title>
-      <link>/publication/lungsbrtreview/</link>
-      <pubDate>Fri, 01 Dec 2017 00:00:00 +0100</pubDate>
-      
-      <guid>/publication/lungsbrtreview/</guid>
-      <description>&amp;nbsp;</description>
-    </item>
-    
-    <item>
-      <title>Lung stereotactic body radiotherapy with an MR-linac – Quantifying the impact of the magnetic field and real-time tumor tracking</title>
-      <link>/publication/ereps1/</link>
-      <pubDate>Wed, 01 Jun 2016 00:00:00 +0200</pubDate>
-      
-      <guid>/publication/ereps1/</guid>
       <description>&amp;nbsp;</description>
     </item>
     

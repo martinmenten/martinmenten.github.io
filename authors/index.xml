@@ -6,7 +6,7 @@
     <description>Recent content in Authors on Martin J. Menten</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>&amp;copy; 2025</copyright>
+    <copyright>&amp;copy; 2026</copyright>
     <lastBuildDate>Thu, 01 Sep 2022 00:00:00 +0200</lastBuildDate>
     
 	<atom:link href="/authors/index.xml" rel="self" type="application/rss+xml" />
@@ -22,47 +22,11 @@
     </item>
     
     <item>
-      <title>A Dunlop</title>
-      <link>/authors/a-dunlop/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/a-dunlop/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Wetscherek</title>
-      <link>/authors/a-wetscherek/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/a-wetscherek/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>AC Tree</title>
-      <link>/authors/ac-tree/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/ac-tree/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>AJ Lotery</title>
       <link>/authors/aj-lotery/</link>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
       
       <guid>/authors/aj-lotery/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>AU Pathmanathan</title>
-      <link>/authors/au-pathmanathan/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/au-pathmanathan/</guid>
       <description></description>
     </item>
     
@@ -94,15 +58,6 @@
     </item>
     
     <item>
-      <title>CP Kamerling</title>
-      <link>/authors/cp-kamerling/</link>
-      <pubDate>Wed, 01 Jun 2016 00:00:00 +0200</pubDate>
-      
-      <guid>/authors/cp-kamerling/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>D Mildenberger</title>
       <link>/authors/d-mildenberger/</link>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0200</pubDate>
@@ -114,18 +69,18 @@
     <item>
       <title>D Rueckert</title>
       <link>/authors/d-rueckert/</link>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 +0200</pubDate>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/d-rueckert/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>F McDonald</title>
-      <link>/authors/f-mcdonald/</link>
-      <pubDate>Wed, 01 Jun 2016 00:00:00 +0200</pubDate>
+      <title>G Kaissis</title>
+      <link>/authors/g-kaissis/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
       
-      <guid>/authors/f-mcdonald/</guid>
+      <guid>/authors/g-kaissis/</guid>
       <description></description>
     </item>
     
@@ -157,11 +112,11 @@
     </item>
     
     <item>
-      <title>J Bertholet</title>
-      <link>/authors/j-bertholet/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
+      <title>J Mengedoht</title>
+      <link>/authors/j-mengedoht/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
       
-      <guid>/authors/j-bertholet/</guid>
+      <guid>/authors/j-mengedoht/</guid>
       <description></description>
     </item>
     
@@ -184,20 +139,20 @@
     </item>
     
     <item>
-      <title>JK Mohajer</title>
-      <link>/authors/jk-mohajer/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/jk-mohajer/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>L Fritsche</title>
       <link>/authors/l-fritsche/</link>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
       
       <guid>/authors/l-fritsche/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>L Kreitner</title>
+      <link>/authors/l-kreitner/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/l-kreitner/</guid>
       <description></description>
     </item>
     
@@ -211,15 +166,6 @@
     </item>
     
     <item>
-      <title>M Moreau</title>
-      <link>/authors/m-moreau/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/m-moreau/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>M Probst</title>
       <link>/authors/m-probst/</link>
       <pubDate>Sun, 01 Oct 2023 00:00:00 +0200</pubDate>
@@ -229,18 +175,9 @@
     </item>
     
     <item>
-      <title>MF Fast</title>
-      <link>/authors/mf-fast/</link>
-      <pubDate>Fri, 01 Dec 2017 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/mf-fast/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>MJ Menten</title>
       <link>/authors/mj-menten/</link>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 +0200</pubDate>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/mj-menten/</guid>
       <description></description>
@@ -267,7 +204,7 @@
     <item>
       <title>P Hager</title>
       <link>/authors/p-hager/</link>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 +0200</pubDate>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/p-hager/</guid>
       <description></description>
@@ -283,38 +220,20 @@
     </item>
     
     <item>
+      <title>R Holland, TRP Taylor, C Holmes, S Riedl, J Mai, M Patsiamanidi, D Mitsopoulou, P Hager, P Müller, JC Paetzold, HPN Scholl, H Bogunović, U Schmidt-Erfurth, D Rueckert, S Sivaprasad, AJ Lotery, MJ Menten</title>
+      <link>/authors/r-holland-trp-taylor-c-holmes-s-riedl-j-mai-m-patsiamanidi-d-mitsopoulou-p-hager-p-m%C3%BCller-jc-paetzold-hpn-scholl-h-bogunovi%C4%87-u-schmidt-erfurth-d-rueckert-s-sivaprasad-aj-lotery-mj-menten/</link>
+      <pubDate>Fri, 01 Aug 2025 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/r-holland-trp-taylor-c-holmes-s-riedl-j-mai-m-patsiamanidi-d-mitsopoulou-p-hager-p-m%C3%BCller-jc-paetzold-hpn-scholl-h-bogunovi%C4%87-u-schmidt-erfurth-d-rueckert-s-sivaprasad-aj-lotery-mj-menten/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>R Kaye</title>
       <link>/authors/r-kaye/</link>
       <pubDate>Sun, 01 Oct 2023 00:00:00 +0200</pubDate>
       
       <guid>/authors/r-kaye/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>R Nilawar</title>
-      <link>/authors/r-nilawar/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/r-nilawar/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>S Marshall</title>
-      <link>/authors/s-marshall/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/s-marshall/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>S Nill</title>
-      <link>/authors/s-nill/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/s-nill/</guid>
       <description></description>
     </item>
     
@@ -351,15 +270,6 @@
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
       
       <guid>/authors/t-prevost/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>U Oelfke</title>
-      <link>/authors/u-oelfke/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/authors/u-oelfke/</guid>
       <description></description>
     </item>
     

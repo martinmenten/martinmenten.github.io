@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>G Kaissis on Martin J. Menten</title>
+    <link>/authors/g-kaissis/</link>
+    <description>Recent content in G Kaissis on Martin J. Menten</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <copyright>&amp;copy; 2026</copyright>
+    <lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0200</lastBuildDate>
+    
+	<atom:link href="/authors/g-kaissis/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Efficient numeracy in language models through single-token number embeddings</title>
+      <link>/publication/llmnumeracy/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/publication/llmnumeracy/</guid>
+      <description>&amp;nbsp;</description>
+    </item>
+    
+  </channel>
+</rss>

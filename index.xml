@@ -6,9 +6,29 @@
     <description>Recent content in Martin J. Menten on Martin J. Menten</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>&amp;copy; 2025</copyright>
-    <lastBuildDate>Sun, 01 Jun 2025 00:00:00 +0200</lastBuildDate>
+    <copyright>&amp;copy; 2026</copyright>
+    <lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Efficient numeracy in language models through single-token number embeddings</title>
+      <link>/publication/llmnumeracy/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/publication/llmnumeracy/</guid>
+      <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Specialized curricula for training vision language models in retinal image analysis</title>
+      <link>/publication/retinavlm/</link>
+      <pubDate>Fri, 01 Aug 2025 00:00:00 +0200</pubDate>
+      
+      <guid>/publication/retinavlm/</guid>
+      <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>A Tale of Two Classes: Adapting Supervised Contrastive Learning to Binary Imbalanced Datasets</title>
@@ -76,36 +96,6 @@
       <pubDate>Thu, 01 Sep 2022 00:00:00 +0200</pubDate>
       
       <guid>/publication/octaseg1/</guid>
-      <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Automatic reconstruction of the delivered dose of the day using MR-linac treatment log files and online MR imaging</title>
-      <link>/publication/odr/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0100</pubDate>
-      
-      <guid>/publication/odr/</guid>
-      <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>MRI-guided lung SBRT: Present and future developments</title>
-      <link>/publication/lungsbrtreview/</link>
-      <pubDate>Fri, 01 Dec 2017 00:00:00 +0100</pubDate>
-      
-      <guid>/publication/lungsbrtreview/</guid>
-      <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Lung stereotactic body radiotherapy with an MR-linac – Quantifying the impact of the magnetic field and real-time tumor tracking</title>
-      <link>/publication/ereps1/</link>
-      <pubDate>Wed, 01 Jun 2016 00:00:00 +0200</pubDate>
-      
-      <guid>/publication/ereps1/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 </description>
     </item>
