@@ -24,7 +24,7 @@
     <item>
       <title>AJ Lotery</title>
       <link>/authors/aj-lotery/</link>
-      <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/aj-lotery/</guid>
       <description></description>
@@ -60,7 +60,7 @@
     <item>
       <title>D Mildenberger</title>
       <link>/authors/d-mildenberger/</link>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/d-mildenberger/</guid>
       <description></description>
@@ -69,7 +69,7 @@
     <item>
       <title>D Rueckert</title>
       <link>/authors/d-rueckert/</link>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/d-rueckert/</guid>
       <description></description>
@@ -87,16 +87,25 @@
     <item>
       <title>H Bogunović</title>
       <link>/authors/h-bogunovi%C4%87/</link>
-      <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/h-bogunovi%C4%87/</guid>
       <description></description>
     </item>
     
     <item>
+      <title>H Qiu</title>
+      <link>/authors/h-qiu/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/h-qiu/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>HPN Scholl</title>
       <link>/authors/hpn-scholl/</link>
-      <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/hpn-scholl/</guid>
       <description></description>
@@ -112,11 +121,29 @@
     </item>
     
     <item>
+      <title>J Brandt</title>
+      <link>/authors/j-brandt/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/j-brandt/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>J Mengedoht</title>
       <link>/authors/j-mengedoht/</link>
       <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/j-mengedoht/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>J Suk</title>
+      <link>/authors/j-suk/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/j-suk/</guid>
       <description></description>
     </item>
     
@@ -177,7 +204,7 @@
     <item>
       <title>MJ Menten</title>
       <link>/authors/mj-menten/</link>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/mj-menten/</guid>
       <description></description>
@@ -247,6 +274,15 @@
     </item>
     
     <item>
+      <title>S Sacu</title>
+      <link>/authors/s-sacu/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/s-sacu/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>S Shit</title>
       <link>/authors/s-shit/</link>
       <pubDate>Sun, 01 Oct 2023 00:00:00 +0200</pubDate>
@@ -258,7 +294,7 @@
     <item>
       <title>S Sivaprasad</title>
       <link>/authors/s-sivaprasad/</link>
-      <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/s-sivaprasad/</guid>
       <description></description>
@@ -276,18 +312,36 @@
     <item>
       <title>U Schmidt-Erfurth</title>
       <link>/authors/u-schmidt-erfurth/</link>
-      <pubDate>Tue, 01 Oct 2024 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/u-schmidt-erfurth/</guid>
       <description></description>
     </item>
     
     <item>
+      <title>V Sideri-Lampretsa</title>
+      <link>/authors/v-sideri-lampretsa/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/v-sideri-lampretsa/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>VA Zimmer</title>
       <link>/authors/va-zimmer/</link>
-      <pubDate>Sun, 01 Oct 2023 00:00:00 +0200</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>/authors/va-zimmer/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>W Karbole</title>
+      <link>/authors/w-karbole/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0200</pubDate>
+      
+      <guid>/authors/w-karbole/</guid>
       <description></description>
     </item>
     

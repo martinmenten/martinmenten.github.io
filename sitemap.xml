@@ -4,6 +4,14 @@
     
     <url>
     
+      <loc>/publication/mpmreg/</loc>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
       <loc>/publication/llmnumeracy/</loc>
       <lastmod>2026-07-01T00:00:00+02:00</lastmod>
     </url>
@@ -93,7 +101,7 @@
     <url>
     
       <loc>/publication_types/2/</loc>
-      <lastmod>2025-08-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -111,7 +119,7 @@
     <url>
     
       <loc>/authors/aj-lotery/</loc>
-      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -172,7 +180,7 @@
     <url>
     
       <loc>/authors/d-mildenberger/</loc>
-      <lastmod>2025-06-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -181,7 +189,7 @@
     <url>
     
       <loc>/authors/d-rueckert/</loc>
-      <lastmod>2026-07-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -199,7 +207,16 @@
     <url>
     
       <loc>/authors/h-bogunovi%C4%87/</loc>
-      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/authors/h-qiu/</loc>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -208,7 +225,7 @@
     <url>
     
       <loc>/authors/hpn-scholl/</loc>
-      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -225,8 +242,26 @@
     
     <url>
     
+      <loc>/authors/j-brandt/</loc>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
       <loc>/authors/j-mengedoht/</loc>
       <lastmod>2026-07-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/authors/j-suk/</loc>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -289,7 +324,7 @@
     <url>
     
       <loc>/authors/mj-menten/</loc>
-      <lastmod>2026-07-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -298,7 +333,7 @@
     <url>
     
       <loc>/</loc>
-      <lastmod>2026-07-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -343,7 +378,7 @@
     <url>
     
       <loc>/publication/</loc>
-      <lastmod>2026-07-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
     </url>
     
   
@@ -386,6 +421,15 @@
     
     <url>
     
+      <loc>/authors/s-sacu/</loc>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
       <loc>/authors/s-shit/</loc>
       <lastmod>2023-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
@@ -396,7 +440,7 @@
     <url>
     
       <loc>/authors/s-sivaprasad/</loc>
-      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -422,7 +466,16 @@
     <url>
     
       <loc>/authors/u-schmidt-erfurth/</loc>
-      <lastmod>2024-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/authors/v-sideri-lampretsa/</loc>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -431,7 +484,16 @@
     <url>
     
       <loc>/authors/va-zimmer/</loc>
-      <lastmod>2023-10-01T00:00:00+02:00</lastmod>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>/authors/w-karbole/</loc>
+      <lastmod>2026-10-01T00:00:00+02:00</lastmod>
       <priority>0</priority>
     </url>
     
